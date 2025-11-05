@@ -1,0 +1,112 @@
+/* Custom Mosaic Theme for CodePlatform */
+
+.mosaic-custom-theme {
+  height: 100%;
+}
+
+/* Window styling */
+.mosaic-custom-theme .mosaic-window {
+  background: hsl(var(--card));
+}
+
+.mosaic-custom-theme .mosaic-window-toolbar {
+  background: hsl(var(--secondary) / 0.3);
+  border-bottom: 1px solid hsl(var(--border));
+  height: 32px;
+  padding: 0 8px;
+}
+
+.mosaic-custom-theme .mosaic-window-title {
+  color: hsl(var(--foreground));
+  font-size: 0.875rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.mosaic-custom-theme .mosaic-window-body {
+  background: hsl(var(--editor-bg));
+  overflow: hidden;
+}
+
+/* Controls */
+.mosaic-custom-theme .mosaic-window-controls {
+  display: flex;
+  gap: 4px;
+}
+
+.mosaic-custom-theme .mosaic-window-controls button {
+  background: transparent;
+  border: none;
+  color: hsl(var(--muted-foreground));
+  cursor: pointer;
+  padding: 4px 6px;
+  border-radius: 4px;
+  transition: all 0.2s;
+}
+
+.mosaic-custom-theme .mosaic-window-controls button:hover {
+  background: hsl(var(--accent) / 0.2);
+  color: hsl(var(--foreground));
+}
+
+/* Split dividers */
+.mosaic-custom-theme .mosaic-split {
+  background: hsl(var(--border));
+}
+
+.mosaic-custom-theme .mosaic-split:hover {
+  background: hsl(var(--primary));
+}
+
+.mosaic-custom-theme .mosaic-split.-row {
+  width: 2px;
+  cursor: col-resize;
+}
+
+.mosaic-custom-theme .mosaic-split.-column {
+  height: 2px;
+  cursor: row-resize;
+}
+
+/* Preview overlay when dragging */
+.mosaic-custom-theme .mosaic-preview {
+  background: hsl(var(--primary) / 0.2);
+  border: 2px solid hsl(var(--primary));
+}
+
+/* Drop targets */
+.mosaic-custom-theme .mosaic-drop-target {
+  background: hsl(var(--primary) / 0.1);
+  border: 2px dashed hsl(var(--primary));
+}
+
+.mosaic-custom-theme .mosaic-drop-target.drop-target-hover {
+  background: hsl(var(--primary) / 0.3);
+  border-color: hsl(var(--primary));
+}
+
+/* Tile container */
+.mosaic-custom-theme .mosaic-tile {
+  margin: 0;
+}
+
+/* Remove default focus outlines */
+.mosaic-custom-theme .mosaic-window:focus {
+  outline: none;
+}
+
+/* Dragging state */
+.mosaic-custom-theme .mosaic-window.dragging {
+  opacity: 0.5;
+}
+
+/* Zero-state (empty mosaic) */
+.mosaic-custom-theme .mosaic-zero-state {
+  background: hsl(var(--background));
+  color: hsl(var(--muted-foreground));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+}
